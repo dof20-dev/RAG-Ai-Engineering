@@ -1,0 +1,24 @@
+# секреты
+.env
+.env.*
+!.env.example
+docs/*
+!docs/test.md
+
+# окружение и кеш
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# сгенерированные данные
+index_cache.pkl
+*.pkl
+data/
+
+# система и редакторы
+.vscode/
+.idea/
+desktop.ini

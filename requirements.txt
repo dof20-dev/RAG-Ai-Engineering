@@ -1,0 +1,11 @@
+ollama
+python-dotenv
+numpy
+rich
+langchain-ollama
+langgraph
+fastapi 
+uvicorn
+psycopg[binary]
+sqlalchemy
+pgvector
