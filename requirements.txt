@@ -9,3 +9,6 @@ uvicorn
 psycopg[binary]
 sqlalchemy
 pgvector
+faster-whisper
+sounddevice
+pyttsx3
