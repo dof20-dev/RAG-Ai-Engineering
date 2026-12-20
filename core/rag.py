@@ -19,4 +19,11 @@ def rag_answer(query: str, chunks: list[dict], index: np.ndarray) -> str:
         "Если ответа в контексте нет, так и скажи.\n\n"
         f"Контекст:\n{context}\n\nВопрос: {query}"
     )
-    return chat(prompt)
+    answer = chat(prompt)
+
+    sources = []
+    for c in found:
+        if c["source"] not in sources:
+            sources.append(c["source"])
+
+    return answer + "\n\nИсточники: " + ", ".join(sources)
