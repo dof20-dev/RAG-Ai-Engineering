@@ -1,0 +1,4 @@
+voice:
+  engine: silero      # silero | piper | windows
+  speaker: eugene     # aidar, baya, kseniya, xenia, eugene
+  speed: 1.0
